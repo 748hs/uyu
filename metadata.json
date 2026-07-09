@@ -1,0 +1,6 @@
+{
+  "name": "Exam Simulator",
+  "description": "A professional 30-question multiple-choice exam prep application featuring offline support, interactive grading, score tracking, expected candidate absent reporting, and an admin panel protected with security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
